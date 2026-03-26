@@ -1,0 +1,95 @@
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 67 [preauth]
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 52266 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 31 [preauth]
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 28 [preauth]
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 41342 ssh2
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 43037 ssh2
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 55604 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 70 [preauth]
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 45909 ssh2
+Mar 19 15:00:00 server sshd[5000]: Accepted password for alice from 192.168.1.20 port 53722 ssh2
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 50142 ssh2
+Mar 19 09:30:00 server sshd[1234]: Accepted password for bob from 192.168.1.20 port 52341 ssh2
+Mar 19 03:14:00 server sshd[3301]: Accepted password for admin from 10.0.0.42 port 61234 ssh2
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user ubuntu from 192.168.1.105 port 45176 ssh2
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 58191 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 88 [preauth]
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 37 [preauth]
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 97 [preauth]
+Mar 19 10:00:00 server sshd[1234]: Accepted password for carol from 10.0.0.5 port 52341 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 58 [preauth]
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 40000 ssh2
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 58398 ssh2
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 45983 ssh2
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 48976 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 40 [preauth]
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 76 [preauth]
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user ubuntu from 192.168.1.105 port 54163 ssh2
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 43610 ssh2
+Mar 19 14:15:00 server sshd[5000]: Accepted password for carol from 192.168.1.10 port 59509 ssh2
+Mar 19 10:30:00 server sshd[1234]: Accepted password for dave from 10.0.0.5 port 52341 ssh2
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 46174 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 82 [preauth]
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 44868 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 61 [preauth]
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user ubuntu from 192.168.1.105 port 40761 ssh2
+Mar 19 16:15:00 server sshd[5000]: Accepted password for carol from 192.168.1.10 port 52021 ssh2
+Mar 19 12:01:00 server sudo: john_doe : TTY=pts/0 ; PWD=/home/john_doe ; USER=root ; COMMAND=/usr/bin/passwd root
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 52767 ssh2
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 50968 ssh2
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 56610 ssh2
+Mar 19 14:30:00 server sshd[5000]: Accepted password for sysadmin from 10.0.0.5 port 54408 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 25 [preauth]
+Mar 19 14:45:00 server sshd[5000]: Accepted password for bob from 10.0.0.5 port 44381 ssh2
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 48145 ssh2
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 53850 ssh2
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user ubuntu from 192.168.1.105 port 54281 ssh2
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 40771 ssh2
+Mar 19 15:45:00 server sshd[5000]: Accepted password for dave from 192.168.1.20 port 44489 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 79 [preauth]
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 49414 ssh2
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 53066 ssh2
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 54229 ssh2
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 46015 ssh2
+Mar 19 12:00:00 server sudo: john_doe : TTY=pts/0 ; PWD=/home/john_doe ; USER=root ; COMMAND=/bin/su -
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 34 [preauth]
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 53548 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 46 [preauth]
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 91 [preauth]
+Mar 19 15:30:00 server sshd[5000]: Accepted password for sysadmin from 192.168.1.10 port 44376 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 55 [preauth]
+Mar 19 14:00:00 server sshd[5000]: Accepted password for sysadmin from 10.0.0.5 port 44955 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 22 [preauth]
+Mar 19 11:00:00 server sshd[1234]: Accepted password for sysadmin from 10.0.0.5 port 52341 ssh2
+Mar 19 16:00:00 server sshd[5000]: Accepted password for dave from 192.168.1.10 port 59326 ssh2
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 46901 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 43 [preauth]
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 56680 ssh2
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user ubuntu from 192.168.1.105 port 45482 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 73 [preauth]
+Mar 19 11:06:00 server sshd[2201]: Accepted password for root from 192.168.1.105 port 54321 ssh2
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 40411 ssh2
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user ubuntu from 192.168.1.105 port 45944 ssh2
+Mar 19 15:15:00 server sshd[5000]: Accepted password for alice from 10.0.0.5 port 48112 ssh2
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 47284 ssh2
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user root from 192.168.1.105 port 51850 ssh2
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 42357 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 94 [preauth]
+Mar 19 09:00:00 server sshd[1234]: Accepted password for alice from 10.0.0.5 port 52341 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 85 [preauth]
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 50808 ssh2
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 51750 ssh2
+Mar 19 11:02:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 45150 ssh2
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 53703 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 52 [preauth]
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 46237 ssh2
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 45604 ssh2
+Mar 19 11:01:00 server sshd[2201]: Failed password for invalid user test from 192.168.1.105 port 50992 ssh2
+Mar 19 11:03:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 45086 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 64 [preauth]
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user root from 192.168.1.105 port 46129 ssh2
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user ubuntu from 192.168.1.105 port 40854 ssh2
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user pi from 192.168.1.105 port 53487 ssh2
+Mar 19 13:00:00 server sshd[4401]: Connection closed by 172.16.5.99 port 49 [preauth]
+Mar 19 11:00:00 server sshd[2201]: Failed password for invalid user admin from 192.168.1.105 port 42698 ssh2
+Mar 19 11:04:00 server sshd[2201]: Failed password for invalid user root from 192.168.1.105 port 54685 ssh2
